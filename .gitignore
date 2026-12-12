@@ -1,0 +1,35 @@
+# Build artifacts & binaries
+build/
+build_*/
+**/build/
+*.exe
+*.o
+*.obj
+*.a
+*.so
+*.out
+*.uf2
+*.bin
+*.elf
+*.hex
+/sdk-include/
+/llama-runtime/
+
+# PlatformIO / IDE / CMake
+.pio/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+.vscode/
+.idea/
+
+# Large AI model weights
+*.gguf
+models/*.gguf
+
+# OS / Python
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
